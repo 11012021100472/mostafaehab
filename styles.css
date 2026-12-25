@@ -540,9 +540,13 @@ html[dir="rtl"] .btn {
   color: var(--muted);
 }
 
-.markets-group .market-flag {
-  font-size: 15px;
-  line-height: 1;
+.markets-group .flag-icon {
+  width: 20px;
+  height: 14px;
+  border-radius: 2px;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
+  display: inline-block;
 }
 
 .markets-strip:hover .markets-track {
@@ -559,7 +563,7 @@ html[dir="rtl"] .btn {
    ========================================================================== */
 .hero {
   position: relative;
-  padding: 46px 0 64px;
+  padding: 28px 0 44px;
 }
 
 .hero-grid {
@@ -685,7 +689,8 @@ html[dir="rtl"] .hero-title {
 
 .portrait-frame {
   position: relative;
-  width: min(100%, 450px);
+  width: min(100%, 400px);
+  max-height: 490px;
   aspect-ratio: 3 / 4;
   border-radius: var(--r-lg);
   overflow: hidden;
@@ -769,14 +774,14 @@ html[dir="rtl"] .portrait-caption span {
 .hero-stats {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin-top: 48px;
+  margin-top: 32px;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.018), transparent);
 }
 
 .hero-stat {
-  padding: 26px 24px;
+  padding: 20px 22px;
   text-align: center;
   border-inline-end: 1px solid var(--line);
 }

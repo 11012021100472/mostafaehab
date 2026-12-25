@@ -1964,6 +1964,11 @@ html[dir="rtl"] .contact-copy h2 {
   margin: 0 0 16px;
 }
 
+.brief-card[dir="rtl"] .brief-lead strong {
+  color: var(--text);
+  font-weight: 700;
+}
+
 .brief-perks {
   display: flex;
   flex-wrap: wrap;

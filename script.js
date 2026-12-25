@@ -1052,15 +1052,13 @@
       const goal = form.goal.value;
       const notes = (form.notes.value || '').trim();
 
-      const msg = currentLang === 'ar'
-        ? `مرحباً مصطفى، أرغب في مناقشة مشروع:\n• الاسم: ${name}\n• البراند/المتجر: ${brand}\n• الميزانية الشهرية: ${budget}\n• الهدف الأساسي: ${goal}${notes ? `\n• تفاصيل إضافية: ${notes}` : ''}`
-        : `Hi Mostafa, I'd like to discuss a growth project:\n• Name: ${name}\n• Brand / Store: ${brand}\n• Monthly Ad Spend: ${budget}\n• Goal: ${goal}${notes ? `\n• Notes: ${notes}` : ''}`;
+      const msg = `مرحباً مصطفى، أرغب في مناقشة مشروع:\n• الاسم: ${name}\n• البراند / المتجر: ${brand}\n• الميزانية الشهرية: ${budget}\n• الهدف الأساسي: ${goal}${notes ? `\n• تفاصيل إضافية: ${notes}` : ''}`;
 
       try {
         await navigator.clipboard.writeText(msg);
-        showToast(currentLang === 'ar' ? 'تم نسخ الملخص! الصقه وأرسله الآن في واتساب.' : 'Brief copied! Opening WhatsApp so you can paste & send.');
+        showToast('تم نسخ بياناتك! الصق الرسالة وابعتها الآن في واتساب.');
       } catch (_) {
-        showToast(currentLang === 'ar' ? 'جاري فتح واتساب...' : 'Opening WhatsApp...');
+        showToast('جاري فتح واتساب...');
       }
 
       window.open('https://wa.me/qr/ECQ5HJTSQEAYA1', '_blank', 'noopener,noreferrer');

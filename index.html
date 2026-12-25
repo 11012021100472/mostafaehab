@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261225-2" />
+  <link rel="stylesheet" href="styles.css?v=20261225-3" />
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -686,45 +686,51 @@
           </div>
         </div>
 
-        <form class="brief-card" id="briefForm" data-reveal="delay-1">
-          <h3 data-i18n="brief.title">Quick Project Brief</h3>
-          <p data-i18n="brief.desc">Share your brand details and budget — we'll copy a clean summary and open WhatsApp so you can paste &amp; send in seconds.</p>
+        <form class="brief-card" id="briefForm" dir="rtl" lang="ar" data-reveal="delay-1">
+          <span class="brief-kicker">مراجعة مبدئية مجانية لبراندك</span>
+          <h3>جاهز تضاعف مبيعاتك وتقلّل تكلفة الأوردر؟</h3>
+          <p class="brief-lead">سيب بياناتك في أقل من 30 ثانية — هراجع متجرك أو حسابك الإعلاني بنفسي، وأرجعلك برؤية عملية واضحة لأسرع الفرص اللي تنقل مبيعاتك لمرحلة تانية، بدون أي التزام.</p>
+          <div class="brief-perks" aria-label="مميزات التواصل">
+            <span><b aria-hidden="true">✓</b> رد مباشر خلال 24 ساعة</span>
+            <span><b aria-hidden="true">✓</b> تحليل مبدئي مجاني</span>
+            <span><b aria-hidden="true">✓</b> سرية تامة للبيانات</span>
+          </div>
           <div class="brief-fields">
             <div class="field">
-              <label for="briefName" data-i18n="brief.name">Your Name</label>
-              <input id="briefName" name="name" type="text" required data-i18n-placeholder="brief.namePh" placeholder="e.g. Ahmed Hassan" />
+              <label for="briefName">اسمك</label>
+              <input id="briefName" name="name" type="text" required placeholder="مثال: أحمد حسن" />
             </div>
             <div class="field">
-              <label for="briefBrand" data-i18n="brief.brand">Brand / Store / Page</label>
-              <input id="briefBrand" name="brand" type="text" required data-i18n-placeholder="brief.brandPh" placeholder="e.g. brandstore.com" />
+              <label for="briefBrand">اسم البراند أو لينك المتجر</label>
+              <input id="briefBrand" name="brand" type="text" required placeholder="مثال: brandstore.com" />
             </div>
             <div class="field">
-              <label for="briefBudget" data-i18n="brief.budget">Monthly Ad Spend</label>
+              <label for="briefBudget">الميزانية الإعلانية الشهرية</label>
               <select id="briefBudget" name="budget">
-                <option value="Under EGP 50K / $1K" data-i18n="brief.b1">Under EGP 50K / $1K</option>
-                <option value="EGP 50K – 200K / $1K – $4K" selected data-i18n="brief.b2">EGP 50K – 200K / $1K – $4K</option>
-                <option value="EGP 200K – 500K / $4K – $10K" data-i18n="brief.b3">EGP 200K – 500K / $4K – $10K</option>
-                <option value="EGP 500K+ / $10K+" data-i18n="brief.b4">EGP 500K+ / $10K+</option>
+                <option value="أقل من 50 ألف ج.م شهرياً (أقل من 1,000 دولار)">أقل من 50 ألف ج.م شهرياً (أقل من 1,000 دولار)</option>
+                <option value="من 50 إلى 200 ألف ج.م شهرياً (1,000 – 4,000 دولار)" selected>من 50 إلى 200 ألف ج.م شهرياً (1,000 – 4,000 دولار)</option>
+                <option value="من 200 إلى 500 ألف ج.م شهرياً (4,000 – 10,000 دولار)">من 200 إلى 500 ألف ج.م شهرياً (4,000 – 10,000 دولار)</option>
+                <option value="أكثر من 500 ألف ج.م شهرياً (+10,000 دولار)">أكثر من 500 ألف ج.م شهرياً (+10,000 دولار)</option>
               </select>
             </div>
             <div class="field">
-              <label for="briefGoal" data-i18n="brief.goal">Primary Goal</label>
+              <label for="briefGoal">هدفك الأساسي</label>
               <select id="briefGoal" name="goal">
-                <option value="E-commerce Sales &amp; Scaling" data-i18n="brief.g1">E-commerce Sales &amp; Scaling</option>
-                <option value="Course / Digital Product Launch" data-i18n="brief.g2">Course / Digital Product Launch</option>
-                <option value="Ad Account Audit &amp; Fix" data-i18n="brief.g3">Ad Account Audit &amp; Fix</option>
-                <option value="Full-Funnel Creative Strategy" data-i18n="brief.g4">Full-Funnel Creative Strategy</option>
+                <option value="توسيع مبيعات متجر إلكتروني">توسيع مبيعات متجر إلكتروني</option>
+                <option value="إطلاق كورس أو منتج رقمي">إطلاق كورس أو منتج رقمي</option>
+                <option value="مراجعة وإصلاح حساب إعلاني">مراجعة وإصلاح حساب إعلاني</option>
+                <option value="استراتيجية كريتيف متكاملة">استراتيجية كريتيف متكاملة</option>
               </select>
             </div>
             <div class="field field-full">
-              <label for="briefNotes" data-i18n="brief.notes">Target / Notes (optional)</label>
-              <textarea id="briefNotes" name="notes" data-i18n-placeholder="brief.notesPh" placeholder="Main product, target market, or current challenge..."></textarea>
+              <label for="briefNotes">احكيلنا باختصار عن منتجك أو التحدي الحالي (اختياري)</label>
+              <textarea id="briefNotes" name="notes" placeholder="المنتج الأساسي، السوق المستهدف، أو المشكلة اللي بتواجهك..."></textarea>
             </div>
           </div>
           <div class="brief-actions">
-            <button type="submit" class="btn btn-primary" data-i18n="brief.submit">Copy Brief &amp; Open WhatsApp ↗</button>
+            <button type="submit" class="btn btn-primary">ابعت بياناتك وافتح واتساب الآن ↗</button>
           </div>
-          <p class="brief-note" data-i18n="brief.note">No spam or newsletters — goes straight to our direct chat.</p>
+          <p class="brief-note">بيتم نسخ ملخص بياناتك تلقائياً عشان تلصقه وتبعته في ثواني على واتساب — بدون أي رسائل مزعجة.</p>
         </form>
       </div>
     </section>
@@ -767,6 +773,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js?v=20261225-2" defer></script>
+  <script src="script.js?v=20261225-3" defer></script>
 </body>
 </html>
